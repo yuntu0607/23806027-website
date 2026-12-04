@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>윤태의 | E-Sports Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0b0c10;
+            --text-color: #c5c6c7;
+            --cyan: #66fcf1;
+            --cyan-dark: #45a29e;
+            --orange: #ff7b00;
+        }
+        * { 
+            box-sizing: border-box; 
+            margin: 0; 
+            padding: 0; 
+        }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background-color: var(--bg-color); 
+            color: var(--text-color); 
+            line-height: 1.6; 
+        }
+        header { 
+            text-align: center; 
+            padding: 4rem 1rem; 
+            border-bottom: 2px solid var(--cyan-dark); 
+            background: linear-gradient(180deg, #111, var(--bg-color)); 
+        }
+        header h1 { 
+            color: var(--cyan); 
+            font-size: 3rem; 
+            text-transform: uppercase; 
+            letter-spacing: 2px; 
+            text-shadow: 0 0 10px var(--cyan); 
+            margin-bottom: 0.5rem; 
+        }
+        header p { 
+            color: var(--orange); 
+            font-size: 1.2rem; 
+            font-weight: bold; 
+        }
+        .container { 
+            max-width: 1000px; 
+            margin: 2rem auto; 
+            padding: 0 2rem; 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 2rem; 
+        }
+        .card { 
+            background-color: #1f2833; 
+            padding: 2rem; 
+            border-radius: 10px; 
+            border: 1px solid #2a3644; 
+            transition: all 0.3s ease; 
+            position: relative; 
+            overflow: hidden; 
+        }
+        .card::before { 
+            content: ''; 
+            position: absolute; 
+            top: 0; 
+            left: 0; 
+            width: 4px; 
+            height: 100%; 
+            background-color: var(--cyan); 
+        }
+        .card:hover { 
+            transform: translateY(-5px); 
+            box-shadow: 0 0 20px rgba(102, 252, 241, 0.4); 
+            border-color: var(--cyan); 
+        }
+        .card h2 { 
+            color: #fff; 
+            margin-bottom: 1.5rem; 
+            font-size: 1.5rem; 
+            display: flex; 
+            align-items: center; 
+            gap: 10px; 
+        }
+        .card h2 span { 
+            color: var(--orange); 
+        }
+        .list-item { 
+            margin-bottom: 0.8rem; 
+            display: flex; 
+            justify-content: space-between; 
+            border-bottom: 1px dashed #444; 
+            padding-bottom: 0.3rem; 
+        }
+        .list-item strong { 
+            color: var(--cyan); 
+        }
+        footer { 
+            text-align: center; 
+            padding: 2rem; 
+            margin-top: 2rem; 
+            border-top: 1px solid #222; 
+            font-size: 0.9rem; 
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>윤태의</h1>
+        <p>Competitive FPS Player & Gear Enthusiast</p>
+    </header>
+    
+    <div class="container">
+        <div class="card">
+            <h2><span>⚡</span> Player Profile</h2>
+            <p>안녕하세요. 승리를 향한 집념과 정교한 에임 최적화를 추구하는 <strong>윤태의</strong>입니다.</p>
+            <br>
+            <p>인체공학적 클로 그립(Claw Grip)에 대한 이해와 3D 모션 트래킹 분석을 통해 최상의 인게임 퍼포먼스를 이끌어내는 데 집중하고 있습니다.</p>
+        </div>
+
+        <div class="card">
+            <h2><span>🎯</span> Overwatch Settings</h2>
+            <div class="list-item"><span>DPI</span> <strong>900</strong></div>
+            <div class="list-item"><span>In-game Sens</span> <strong>4.98</strong></div>
+            <div class="list-item"><span>Widowmaker Zoom</span> <strong>37.20</strong></div>
+            <div class="list-item"><span>Polling Rate</span> <strong>2000 Hz</strong></div>
+            <div class="list-item"><span>Grip Style</span> <strong>Claw Grip</strong></div>
+        </div>
+
+        <div class="card">
+            <h2><span>💻</span> Gear Setup</h2>
+            <div class="list-item"><span>CPU</span> <strong>AMD Ryzen™ 7 9800X3D</strong></div>
+            <div class="list-item"><span>GPU</span> <strong>NVIDIA GeForce RTX 5070 Ti</strong></div>
+            <div class="list-item"><span>Mouse</span> <strong>ATK F1 Ultimate</strong></div>
+            <div class="list-item"><span>Mousepad (Main)</span> <strong>ATK 99G</strong></div>
+            <div class="list-item"><span>Mousepad (Sub)</span> <strong>ATK Blaze (렬패드)</strong></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Yoon Tae-ui. All rights reserved.</p>
+    </footer>
+</body>
+</html>
